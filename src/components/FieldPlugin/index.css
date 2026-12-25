@@ -1,0 +1,273 @@
+.btn {
+  font-size: 12px;
+  font-weight: 500;
+  padding: 0.4rem 1rem;
+  border-radius: 0.3125rem;
+  cursor: pointer;
+  transition: background-color 0.2s ease-in-out;
+  background: rgb(104, 121, 235);
+  color: white;
+  border: none;
+}
+
+.btn:hover {
+  background-color: rgb(81, 101, 232);
+}
+
+.bg-green {
+  background-color: rgb(0, 179, 176);
+}
+
+.bg-green:hover {
+  background-color: rgb(0, 135, 133);
+}
+
+.bg-gray {
+  background-color: rgb(107, 114, 128);
+}
+
+.bg-gray:hover {
+  background-color: rgb(75, 85, 99);
+}
+
+.btn:disabled {
+  cursor: not-allowed;
+  opacity: 0.5;
+}
+
+.xp-actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: 12px;
+  margin-top: 10px;
+}
+
+.xp-config {
+  font-size: 13px;
+  color: #4d4e4e;
+}
+
+.xp-config p,
+.xp-config ul {
+  margin: 0 0 8px;
+}
+
+.xp-error,
+.xp-unavailable {
+  color: #d92d20;
+}
+
+.xp-error {
+  font-size: 12px;
+  margin: 8px 0 0;
+}
+
+/* List */
+.xp-remove-all {
+  text-align: right;
+}
+
+.xp-remove-all button {
+  padding: 0;
+  border: none;
+  background: none;
+  font: inherit;
+  font-size: 12px;
+  color: #d92d20;
+  cursor: pointer;
+}
+
+.xp-remove-all button:hover {
+  color: black;
+}
+
+.xp-list {
+  max-height: 350px;
+  overflow-y: auto;
+}
+
+.xp-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 8px;
+  padding: 4px 8px;
+  border: 1px solid lightgray;
+  border-radius: 5px;
+  background: white;
+  color: rgb(55, 65, 75);
+  font-size: 12px;
+}
+
+.xp-drag-handle {
+  cursor: grab;
+  font-size: 16px;
+  color: #9ca3af;
+}
+
+.xp-thumbnail {
+  flex-shrink: 0;
+  width: 72px;
+  height: 48px;
+  border-radius: 4px;
+  background: #f3f4f6;
+  object-fit: cover;
+}
+
+.xp-item-text {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.xp-item-name {
+  overflow: hidden;
+  font-weight: 600;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.xp-icon-btn {
+  display: flex;
+  padding: 4px;
+  border: none;
+  background: none;
+  color: #374151;
+  cursor: pointer;
+}
+
+.xp-icon-btn:hover {
+  color: rgb(0, 179, 176);
+}
+
+.xp-icon-btn-danger:hover {
+  color: #d92d20;
+}
+
+.xp-total {
+  margin-top: 8px;
+  font-size: 12px;
+}
+
+/* Picker */
+.xp-picker-container {
+  height: calc(100vh - 60px);
+}
+
+.xp-picker-message {
+  padding: 48px 24px;
+  font-size: 14px;
+  text-align: center;
+}
+
+.xp-picker-message .xp-actions {
+  justify-content: center;
+}
+
+/* Preview */
+.xp-preview {
+  position: fixed;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  background: #fff;
+  font-size: 13px;
+  color: #374151;
+}
+
+.xp-preview-header {
+  display: flex;
+  gap: 16px;
+  padding: 12px 16px;
+  border-bottom: 1px solid #e5e7eb;
+  background: #f9fafb;
+}
+
+.xp-preview-title {
+  overflow: hidden;
+  font-weight: 600;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.xp-preview-header a {
+  flex-shrink: 0;
+}
+
+.xp-preview-body {
+  display: flex;
+  flex: 1;
+  min-height: 0;
+}
+
+.xp-preview-area {
+  position: relative;
+  display: flex;
+  flex: 1;
+  align-items: center;
+  justify-content: center;
+  min-width: 0;
+  background: #f3f4f6;
+}
+
+.xp-preview-frame {
+  border: none;
+}
+
+.xp-nav-arrow {
+  position: absolute;
+  top: 50%;
+  z-index: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  border: 1px solid #e5e7eb;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.9);
+  color: #374151;
+  cursor: pointer;
+  transform: translateY(-50%);
+}
+
+.xp-nav-arrow:hover {
+  background: #fff;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);
+}
+
+.xp-nav-prev {
+  left: 12px;
+}
+
+.xp-nav-next {
+  right: 12px;
+}
+
+.xp-preview-sidebar {
+  flex-shrink: 0;
+  box-sizing: border-box;
+  width: 280px;
+  margin: 0;
+  padding: 16px;
+  overflow-y: auto;
+  border-left: 1px solid #e5e7eb;
+}
+
+.xp-preview-sidebar dt {
+  font-size: 11px;
+  font-weight: 600;
+  color: #6b7280;
+  text-transform: uppercase;
+}
+
+.xp-preview-sidebar dd {
+  margin: 0 0 12px;
+  word-break: break-word;
+}
+
+.xp-preview-id {
+  font-family: monospace;
+}
